@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>3D Face Tracking Parallax</title>
+  <link rel="stylesheet" href="./src/style.css" />
+</head>
+
+<body>
+  <div id="app">
+    <canvas id="canvas"></canvas>
+    <div id="overlay">
+      <h1>3D Face Tracking</h1>
+      <p id="status">Initializing...</p>
+      <div id="debug-info" style="display: none;">
+        X: <span id="x-val">0</span>
+        Y: <span id="y-val">0</span>
+        Z: <span id="z-val">0</span>
+      </div>
+      <button id="start-btn">Start Camera</button>
+      <div id="calibration-controls" style="display: none; text-align: center;">
+        <p style="margin-bottom: 10px; font-size: 0.9rem; opacity: 0.8;">Look at the center of the screen and click
+          Calibrate</p>
+        <button id="calibrate-btn">Calibrate Center</button>
+      </div>
+    </div>
+    <!-- Video element for MediaPipe (hidden) -->
+    <video id="webcam" style="display: none;" autoplay playsinline></video>
+  </div>
+  <script type="module" src="/src/main.js"></script>
+</body>
+
+</html>
